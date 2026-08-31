@@ -1,0 +1,43 @@
+/* *{
+
+}
+body{
+  
+} */
+
+
+#table1{
+  /* background-color: red; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  text-transform: capitalize;
+  border: none;
+  /* min-height: 100vh; */
+}
+
+.td1{
+  border: none;
+}
+
+td{
+  border-style: solid;
+  border-width: 1px;
+  border-color: black;
+
+}
+
+.bg1{
+  background-color: #f99;
+}
+.bg2{
+  background-color:#9cf;
+}
+.bg3{
+  background-color:#fdff8c;
+}
+.bg4{
+background-color:#9bff99 ;
+}
